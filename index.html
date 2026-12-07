@@ -232,6 +232,79 @@
   .key:active{background:var(--panel3)}
   .key.ghost{background:transparent;border-color:transparent;font-size:13px;color:var(--muted)}
   .loading{padding:60px 0;text-align:center;color:var(--muted);font-family:var(--mono);font-size:12px;letter-spacing:.08em}
+  .helpbtn{width:28px;height:28px;border-radius:50%;border:1px solid var(--line2);background:var(--panel);color:var(--muted);font-weight:800;font-size:13px;flex:none}
+  .navbtn svg.ni{width:22px;height:22px}
+  .tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+  .tile{position:relative;overflow:hidden;text-align:left;border-radius:18px;padding:16px 15px 15px;background:var(--panel);border:1px solid var(--line2);min-height:126px;display:flex;flex-direction:column}
+  .tile .ti{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--tc);color:#fff;margin-bottom:auto}
+  .tile .ti svg{width:20px;height:20px}
+  .tile b{font-size:15.5px;margin-top:12px;display:block}
+  .tile span{font-size:11.5px;color:var(--muted);margin-top:3px;display:block;line-height:1.35}
+  .tile:after{content:'';position:absolute;width:120px;height:120px;border-radius:50%;right:-40px;top:-40px;background:radial-gradient(circle,var(--tc),transparent 70%);opacity:.28}
+  .sechead{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted2);margin:22px 2px 0}
+  .seg{display:flex;background:var(--panel);border:1px solid var(--line2);border-radius:13px;padding:4px;gap:4px;margin-top:16px}
+  .seg button{flex:1;padding:10px 4px;border-radius:9px;font-weight:800;font-size:13px;color:var(--muted)}
+  .seg button[data-on="1"]{background:linear-gradient(135deg,var(--hc),var(--hc2));color:#fff;box-shadow:0 6px 16px -8px rgba(139,92,246,.9)}
+  .hscroll{display:flex;gap:8px;overflow-x:auto;margin:14px -16px 0;padding:0 16px 4px;scrollbar-width:none}
+  .hscroll::-webkit-scrollbar{display:none}
+  .pchip{flex:none;border:1px solid var(--line2);background:var(--panel);color:var(--muted);border-radius:999px;padding:9px 14px;font-size:12.5px;font-weight:700;white-space:nowrap}
+  .pchip[data-on="1"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .grpchips{display:flex;gap:6px;margin-top:14px;align-items:center}
+  .grpchips .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--muted2);text-transform:uppercase;margin-right:4px}
+  .gchip{border-radius:999px;padding:6px 12px;font-size:11.5px;font-weight:900;border:1px solid var(--line2);color:var(--muted);background:var(--panel)}
+  .gchip[data-on="1"]{background:linear-gradient(135deg,var(--pa),var(--pb));color:var(--pi);border-color:transparent}
+  .plansub{color:var(--muted);font-size:12.5px;margin:10px 2px 0}
+  .cal{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+  .day{display:flex;gap:12px;align-items:stretch;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px}
+  .day.today{border-color:var(--hc2);box-shadow:0 0 0 1px var(--hc2) inset,0 10px 26px -16px rgba(139,92,246,.9)}
+  .day.rest{opacity:.62}
+  .dlab{width:54px;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:11px;background:var(--panel2);padding:6px 0}
+  .dlab b{font-family:var(--mono);font-size:13.5px;letter-spacing:.06em}
+  .dlab i{font-style:normal;font-family:var(--mono);font-size:8.5px;letter-spacing:.1em;color:var(--hcl);margin-top:3px;font-weight:800}
+  .day.today .dlab{background:linear-gradient(135deg,var(--hc),var(--hc2))}
+  .day.today .dlab i{color:#fff}
+  .sess{flex:1;display:flex;flex-direction:column;gap:6px;justify-content:center;min-width:0}
+  .spill{display:flex;align-items:center;gap:9px;border-radius:11px;padding:9px 11px;background:color-mix(in srgb,var(--k) 14%,var(--panel));border:1px solid color-mix(in srgb,var(--k) 40%,transparent);text-align:left;width:100%}
+  .spill .sd{width:8px;height:8px;border-radius:50%;background:var(--k);flex:none;box-shadow:0 0 8px var(--k)}
+  .spill .st{flex:1;font-size:13.5px;font-weight:700;line-height:1.3}
+  .spill .so{font-family:var(--mono);font-size:9px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase;flex:none}
+  .spill .sg{color:var(--k);font-size:18px;line-height:1;flex:none}
+  .spill.off{background:transparent;border-style:dashed;border-color:var(--line2)}
+  .spill.off .st{color:var(--muted);font-weight:600}
+  .legend{display:flex;flex-wrap:wrap;gap:12px;margin:14px 2px 0;font-size:11px;color:var(--muted)}
+  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .legend i{width:8px;height:8px;border-radius:50%;background:var(--k)}
+  .callout{display:flex;gap:12px;margin-top:10px;padding:14px;border-radius:14px;background:linear-gradient(135deg,rgba(96,45,137,.28),rgba(26,35,50,.6));border:1px solid rgba(139,92,246,.35);font-size:13px;line-height:1.55;color:var(--ink)}
+  .callout .ci{width:28px;height:28px;border-radius:9px;background:var(--hc);display:grid;place-items:center;flex:none;font-size:14px}
+  .fcard{background:var(--panel);border:1px solid var(--line);border-radius:16px;margin-top:10px;overflow:hidden;border-left:4px solid var(--k)}
+  .fcard .fh{display:flex;gap:12px;align-items:center;padding:14px 15px 10px}
+  .fcard .fi{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:color-mix(in srgb,var(--k) 22%,var(--panel2));color:var(--k);flex:none}
+  .fcard .fi svg{width:20px;height:20px}
+  .fcard .ft{font-weight:800;font-size:15.5px;line-height:1.25}
+  .fcard .fw{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--k);margin-top:3px}
+  .fcard ul{list-style:none;margin:0;padding:0 15px 12px}
+  .fcard li{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.45}
+  .fcard li:before{content:'';width:6px;height:6px;border-radius:50%;background:var(--k);margin-top:7px;flex:none}
+  .fcard li.big{font-weight:800;font-size:15px}
+  .fcard li.big:before{display:none}
+  .fcard .empty{padding:0 15px 14px;color:var(--muted);font-size:13px}
+  .linkchip{margin-left:auto;font-family:var(--mono);font-size:10.5px;color:var(--k);border:1px solid var(--k);border-radius:999px;padding:3px 9px;flex:none}
+  details.wcard{background:var(--panel);border:1px solid var(--line);border-radius:16px;margin-top:10px;overflow:hidden}
+  details.wcard summary{list-style:none;display:flex;align-items:center;gap:12px;padding:14px 15px;cursor:pointer}
+  details.wcard summary::-webkit-details-marker{display:none}
+  .wnum{width:34px;height:34px;border-radius:10px;background:var(--k);color:#0B1220;font-weight:900;display:grid;place-items:center;flex:none;font-family:var(--mono)}
+  .wt{flex:1;min-width:0}
+  .wt b{display:block;font-size:15px}
+  .wtags{display:flex;gap:6px;flex-wrap:wrap;margin-top:5px}
+  .wtags span{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--k);border:1px solid color-mix(in srgb,var(--k) 50%,transparent);border-radius:999px;padding:2px 8px}
+  .wchev{color:var(--muted2);font-size:20px;transition:transform .15s}
+  details.wcard[open] .wchev{transform:rotate(90deg)}
+  .wlist{padding:0 15px 12px;counter-reset:w}
+  .witem{display:flex;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--line);font-size:14px}
+  .witem:before{counter-increment:w;content:counter(w);font-family:var(--mono);font-size:11px;color:var(--muted2);width:18px;flex:none}
+  .witem .wn{flex:1;line-height:1.35}
+  .witem .wd{font-family:var(--mono);font-size:11px;color:var(--k);background:color-mix(in srgb,var(--k) 14%,transparent);border-radius:7px;padding:3px 7px;flex:none}
+  .groupnote{font-size:12px;color:var(--muted);margin:10px 2px 0}
   @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
@@ -241,12 +314,14 @@
 <header><div class="wrap top">
   <div class="brand">HOLY CROSS <b>FOOTBALL</b></div>
   <div class="ctx" id="ctx"></div>
+  <button class="helpbtn" onclick="go('help')" aria-label="How it works">?</button>
 </div></header>
 <main class="wrap" id="view"><div class="loading">Loading…</div></main>
 <nav><div class="navin">
-  <button class="navbtn" data-nav="today"><span class="ni">&#9678;</span><span class="nl">Today</span></button>
-  <button class="navbtn" data-nav="programs"><span class="ni">&#9636;</span><span class="nl">Programs</span></button>
-  <button class="navbtn" data-nav="info"><span class="ni">&#8505;</span><span class="nl">Info</span></button>
+  <button class="navbtn" data-nav="today"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3"/></svg><span class="nl">Today</span></button>
+  <button class="navbtn" data-nav="programs"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h2M19 12h2M6 8v8M18 8v8M8.5 10v4M15.5 10v4M8.5 12h7"/></svg><span class="nl">Lifts</span></button>
+  <button class="navbtn" data-nav="schedule"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><circle cx="8.5" cy="14.5" r="1" fill="currentColor"/><circle cx="12" cy="14.5" r="1" fill="currentColor"/></svg><span class="nl">Schedule</span></button>
+  <button class="navbtn" data-nav="field"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 7 19h10L12 3.5Z"/><path d="M5 19h14M9.2 12.5h5.6"/></svg><span class="nl">Field</span></button>
 </div></nav>
 
 <div class="scrim" id="scrim" onclick="Timer.bg(event)"><div class="sheet">
@@ -378,14 +453,16 @@ function renderCtx(){
   const pend=QUEUE.length?` · ${QUEUE.length} to sync`:'';
   let t=esc(firstName()||'');
   const p=progOf(document.body.dataset.prog);
-  if(p&&POS.prog===p.key&&TAB!=='programs'&&TAB!=='info'&&POS.lift){t+=` · ${esc(p.label)} · WK ${POS.week}`;}
+  if(p&&POS.prog===p.key&&!['programs','schedule','field','help'].includes(TAB)&&POS.lift){t+=` · ${esc(p.label)} · WK ${POS.week}`;}
   $('#ctx').innerHTML=`<span class="dot ${off?'off':''}"></span>${t}${off?' · offline':''}${pend}`;
 }
 function navOn(t){document.querySelectorAll('.navbtn').forEach(b=>b.dataset.on=(b.dataset.nav===t)?'1':'0');}
 function render(){
   if(!SESSION)return;
   if(!DATA){$('#view').innerHTML=`<div class="loading">${navigator.onLine?'Loading your program…':'Connect to the internet once to load your program.'}</div>`;renderCtx();return;}
-  if(TAB==='info'){setProgTheme(null);navOn('info');viewInfo();}
+  if(TAB==='help'){setProgTheme(null);navOn('');viewHelp();}
+  else if(TAB==='schedule'){setProgTheme(null);navOn('schedule');viewSchedule();}
+  else if(TAB==='field'){setProgTheme(null);navOn('field');viewField();}
   else if(TAB==='today'){navOn('today');if(POS.prog&&POS.lift&&progOf(POS.prog))viewLift(POS.prog,POS.phase,POS.lift,POS.week);else{TAB='programs';return render();}}
   else if(TAB==='program'){navOn('programs');viewProgram(POS.prog);}
   else if(TAB==='lift'){navOn('today');viewLift(POS.prog,POS.phase,POS.lift,POS.week);}
@@ -413,6 +490,11 @@ function viewHome(){
         <div class="pl">${esc(p.label)}</div>
         <div><div class="pf">${esc(p.full)}</div><div class="pm">${n} lifts · ${w} weeks</div></div>
         <div class="go">&rsaquo;</div></button>`;}).join('')}
+    </div>
+    <div class="sechead">Beyond the weight room</div>
+    <div class="tiles">
+      <button class="tile" style="--tc:#8B5CF6" onclick="go('schedule')"><div class="ti">${SVG.cal}</div><b>Weekly Schedule</b><span>Which day to lift, run and recover</span></button>
+      <button class="tile" style="--tc:#FB923C" onclick="go('field')"><div class="ti">${SVG.cone}</div><b>Field &amp; Conditioning</b><span>Speed, change of direction, shuttles &amp; warm ups</span></button>
     </div>
     <div class="foot">Holy Cross Football · Sport Performance</div>`;
 }
@@ -535,19 +617,211 @@ function vimeoEmbed(url){const s=String(url||'');const m=s.match(/vimeo\.com\/(?
 function toggleVideo(btn){const wrap=btn.parentElement.querySelector('.vidwrap');if(!wrap)return;const open=wrap.dataset.open==='1';wrap.dataset.open=open?'0':'1';
   if(!open){const f=wrap.querySelector('iframe');if(f&&!f.src)f.src=f.dataset.src;}}
 
-/* ---------- info ---------- */
-function viewInfo(){
-  const tabs=[{k:'how',n:'How it works'}].concat((DATA.info||[]).map(t=>({k:t.name,n:t.name})));
-  if(!tabs.find(t=>t.k===INFO_TAB))INFO_TAB='how';
-  let h=`<div class="eyebrow" style="margin-top:20px">Holy Cross Football</div><h1>Info</h1>
-    <div class="chips">${tabs.map(t=>`<button class="chip" data-on="${t.k===INFO_TAB?1:0}" onclick="setInfo('${esc(t.k)}')">${esc(titleCase(t.n))}</button>`).join('')}</div>`;
-  if(INFO_TAB==='how')h+=howItWorks();
-  else{const t=DATA.info.find(x=>x.name===INFO_TAB);h+=renderGrid(t.rows);}
-  h+=`<div class="foot">Holy Cross Football · Sport Performance</div>`;
+/* ---------- schedule / field / help ---------- */
+const SVG={
+  cal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>',
+  cone:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 7 19h10L12 3.5Z"/><path d="M5 19h14M9.2 12.5h5.6"/></svg>',
+  bolt:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>',
+  heart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1Z"/><path d="M3.5 12h4l2-3 3 6 2-3h6"/></svg>',
+  zig:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 10 14l-4-4 8-6M14 4h4v4"/></svg>',
+  run:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="4.5" r="2"/><path d="M8 21l3-6 3 3v5M6 12l3-4 4 1 3 4h3M11 15l-1-4"/></svg>'
+};
+const KIND={
+  lift:{k:'#A78BFA',n:'Lift'}, speed:{k:'#FB923C',n:'Speed'}, cond:{k:'#F87171',n:'Conditioning'},
+  light:{k:'#2DD4BF',n:'Light / Regen'}, field:{k:'#38BDF8',n:'Field'}, off:{k:'#64748B',n:'Off'}
+};
+function kindOf(t){
+  const s=String(t||'').toLowerCase().trim();
+  if(!s||s==='off')return 'off';
+  if(/condition|esd|shuttle/.test(s))return 'cond';
+  if(/\blift\b|^lower\s*\d|^upper\s*\d/.test(s))return 'lift';
+  if(/speed|accel|sprint|linear/.test(s))return 'speed';
+  if(/regen|mobility|light|recover/.test(s))return 'light';
+  return 'field';
+}
+function liftFromText(t){
+  const s=String(t||'').toLowerCase();let m=s.match(/lift\s*(\d)/);if(m)return 'l'+m[1];
+  m=s.match(/(lower|upper)\s*(\d)/);if(m)return 'l'+({lower1:1,upper1:2,lower2:3,upper2:4}[m[1]+m[2]]||'');return null;
+}
+const ACR=/^(QB|QBS|ESD|RDL|COD|W\/|SL|MB|DB|ISO)$/i;
+function nice(s){return String(s||'').trim().toLowerCase().split(/\s+/).map(w=>ACR.test(w.replace(/[()]/g,''))?w.toUpperCase().replace('W/','w/'):w.replace(/^(\(?)(\w)/,(a,p,c)=>p+c.toUpperCase())).join(' ');}
+function paren(s){const m=String(s||'').match(/\(([^)]*)\)/);return m?m[1]:'';}
+function noParen(s){return String(s||'').replace(/\s*\([^)]*\)/g,'').trim();}
+function isNote(r){const f=r.filter(Boolean);return f.length===1&&f[0].length>70;}
+function infoSheet(re){return (DATA.info||[]).find(t=>re.test(t.name));}
+function fieldGroup(){return Store.get('fgrp',null)||myProg()||'skill';}
+function setFieldGroup(k){Store.set('fgrp',k);render();}
+function grpMatch(text,k){const s=String(text).toUpperCase();
+  if(k==='qb')return /\bQBS?\b/.test(s);if(k==='skill')return /\bSKILL\b/.test(s);if(k==='line')return /\bLINE\b/.test(s);return false;}
+function grpTagged(text){return /\bQBS?\b|\bSKILL\b|\bLINE\b/.test(String(text).toUpperCase());}
+function groupChips(){
+  const g=fieldGroup();
+  return `<div class="grpchips"><span class="lbl">Showing</span>${POSITIONS.map(p=>`<button class="gchip pb-${p.key}" data-on="${g===p.key?1:0}" onclick="setFieldGroup('${p.key}')">${p.label}</button>`).join('')}</div>`;
+}
+function weekPips(n,cur,fn){return `<div class="weeks">${Array.from({length:n},(_,i)=>i+1).map(w=>`<button class="pip" data-on="${w===cur?1:0}" onclick="${fn}(${w})">WK ${w}</button>`).join('')}</div>`;}
+function lines(text){return String(text||'').split(/\n|;\s*/).map(x=>x.trim()).filter(Boolean);}
+
+/* ===== SCHEDULE ===== */
+function parseSchedule(rows){
+  const plans=[],notes=[];let i=0;
+  while(i<rows.length){
+    const r=rows[i],f=r.filter(Boolean);
+    if(!f.length){i++;continue;}
+    if(isNote(r)){notes.push(f[0]);i++;continue;}
+    if(f.length===1){                       // block title
+      const title=f[0];const hdr=rows[i+1]||[];const days=hdr.slice(1).map(x=>x.trim());
+      let j=i+2;const data=[];
+      while(j<rows.length&&rows[j].filter(Boolean).length>1&&!isNote(rows[j])){data.push(rows[j]);j++;}
+      if(data.length&&data.every(d=>/^option/i.test(d[0]))){
+        data.forEach(d=>plans.push({label:nice(d[0]),sub:nice(title),days,sessions:[{lab:'',cells:d.slice(1)}]}));
+      } else if(data.length){
+        let label=nice(noParen(title)).replace(/\s*-\s*w\/\s*Field Work/i,' + Field').replace(/^For People Running /i,'').replace(/ Schedule Layout$/i,' Layout');
+        label=label.replace(/^Routes/i,'Routes');
+        plans.push({label,sub:paren(title),days,sessions:data.map(d=>({lab:d[0],cells:d.slice(1)}))});
+      }
+      i=j;continue;
+    }
+    i++;
+  }
+  return {plans,notes};
+}
+function setPlan(i){Store.set('plan',i);render();}
+function viewSchedule(){
+  const sh=infoSheet(/SCHEDULE/i);
+  let h=`<div class="eyebrow" style="margin-top:20px">Your week</div><h1>Schedule</h1>`;
+  if(!sh){$('#view').innerHTML=h+`<div class="infobox">No schedule yet.</div>`;return;}
+  const {plans,notes}=parseSchedule(sh.rows);
+  let pi=Math.min(Store.get('plan',0),plans.length-1);if(pi<0)pi=0;
+  const P=plans[pi];
+  h+=`<div class="sub">Pick the setup that fits your week. Tap a lift to open it.</div>
+    <div class="hscroll">${plans.map((p,i)=>`<button class="pchip" data-on="${i===pi?1:0}" onclick="setPlan(${i})">${esc(p.label)}</button>`).join('')}</div>`;
+  if(P){
+    if(P.sub)h+=`<div class="plansub">${esc(nice(P.sub))}</div>`;
+    const wd=['SUN','MON','TUE','WED','THU','FRI','SAT'][new Date().getDay()];
+    const prog=POS.prog||myProg()||'skill';
+    h+=`<div class="cal">${P.days.map((d,di)=>{
+      if(!d)return '';
+      const items=P.sessions.map(s=>({lab:s.lab,t:(s.cells[di]||'').trim()})).filter(x=>x.t);
+      const allOff=!items.length||items.every(x=>kindOf(x.t)==='off');
+      const today=d.toUpperCase().slice(0,3)===wd;
+      const multi=P.sessions.length>1;
+      return `<div class="day ${today?'today':''} ${allOff?'rest':''}"><div class="dlab"><b>${esc(d.length<=4?d.toUpperCase():d)}</b>${today?'<i>TODAY</i>':''}</div><div class="sess">
+        ${(items.length?items:[{lab:'',t:'Off'}]).map(x=>{const k=kindOf(x.t);const lift=k==='lift'?liftFromText(x.t):null;
+          const ord=multi&&x.lab?(/^first$/i.test(x.lab)?'1st':/^second$/i.test(x.lab)?'2nd':x.lab):'';
+          const inner=`<span class="sd"></span><span class="st">${esc(x.t)}</span>${ord?`<span class="so">${esc(ord)}</span>`:''}${lift?'<span class="sg">&rsaquo;</span>':''}`;
+          return lift?`<button class="spill" style="--k:${KIND[k].k}" onclick="openLiftFromSchedule('${prog}','${lift}')">${inner}</button>`
+                     :`<div class="spill ${k==='off'?'off':''}" style="--k:${KIND[k].k}">${inner}</div>`;}).join('')}
+      </div></div>`;}).join('')}</div>
+      <div class="legend">${['lift','speed','field','cond','light'].map(k=>`<span style="--k:${KIND[k].k}"><i></i>${KIND[k].n}</span>`).join('')}</div>`;
+  }
+  if(notes.length)h+=`<div class="sechead">From the coaches</div>`+notes.map(n=>`<div class="callout"><div class="ci">&#128204;</div><div>${esc(n)}</div></div>`).join('');
+  h+=`<div class="foot">Holy Cross Football · Schedule</div>`;
   $('#view').innerHTML=h;
 }
-function setInfo(k){INFO_TAB=k;Store.set('infotab',k);render();}
-function titleCase(s){return String(s).toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());}
+function openLiftFromSchedule(prog,lift){const p=progOf(prog)||DATA.programs[0];const ph=p.phases[0];if(!ph||!liftOf(ph,lift))return;openLift(p.key,ph.id,lift);}
+
+/* ===== FIELD ===== */
+function setFieldTab(t){Store.set('ftab',t);render();}
+function setFieldWeek(w){Store.set('fwk',w);render();}
+function viewField(){
+  const tabs=[];
+  if(infoSheet(/FIELD WORK/i))tabs.push({k:'work',n:'Field Work'});
+  if(infoSheet(/CONDITION/i))tabs.push({k:'cond',n:'Conditioning'});
+  if(infoSheet(/WARM/i))tabs.push({k:'warm',n:'Warm Ups'});
+  (DATA.info||[]).filter(t=>!/SCHEDULE|FIELD WORK|CONDITION|WARM/i.test(t.name)).forEach(t=>tabs.push({k:'x:'+t.name,n:nice(t.name)}));
+  let ft=Store.get('ftab','work');if(!tabs.find(t=>t.k===ft))ft=tabs.length?tabs[0].k:'';
+  let h=`<div class="eyebrow" style="margin-top:20px">Outside the weight room</div><h1>Field</h1>
+    <div class="seg">${tabs.map(t=>`<button data-on="${t.k===ft?1:0}" onclick="setFieldTab('${esc(t.k)}')">${esc(t.n)}</button>`).join('')}</div>`;
+  if(ft==='work')h+=fieldWork();
+  else if(ft==='cond')h+=conditioning();
+  else if(ft==='warm')h+=warmUps();
+  else if(ft.startsWith('x:')){const t=infoSheet(new RegExp('^'+ft.slice(2).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'$'));if(t)h+=renderGrid(t.rows);}
+  h+=`<div class="foot">Holy Cross Football · Field</div>`;
+  $('#view').innerHTML=h;
+}
+function fieldIcon(name){const k=kindOf(name);return {speed:SVG.bolt,cond:SVG.heart,field:SVG.zig,light:SVG.run}[k]||SVG.cone;}
+function fieldWork(){
+  const sh=infoSheet(/FIELD WORK/i);const rows=sh.rows;
+  const hi=rows.findIndex(r=>!r[0]&&r.filter(Boolean).length>1);if(hi<0)return renderGrid(rows);
+  const title=(rows.slice(0,hi).map(r=>r.filter(Boolean)[0]).filter(Boolean)[0])||'';
+  const hdr=rows[hi];const weeks=rows.slice(hi+1).filter(r=>r[0]);
+  // group columns that are the same session for different position groups
+  const sessions=[];
+  hdr.forEach((c,ci)=>{if(!ci||!c)return;
+    const base=noParen(c).replace(/\s*-\s*(SKILL[^-]*|LINE|QBS?)\s*$/i,'').trim()+'|'+paren(c);
+    let s=sessions.find(x=>x.base===base);if(!s){s={base,name:noParen(c).replace(/\s*-\s*(SKILL[^-]*|LINE|QBS?)\s*$/i,'').trim(),when:paren(c),cols:[]};sessions.push(s);}
+    s.cols.push({ci,tag:c});});
+  const g=fieldGroup();let wk=Math.min(Store.get('fwk',1),weeks.length);if(wk<1)wk=1;
+  const row=weeks[wk-1]||[];
+  let h=groupChips()+weekPips(weeks.length,wk,'setFieldWeek');
+  if(title)h+=`<div class="groupnote">${esc(nice(title))}</div>`;
+  sessions.forEach(s=>{
+    let col=s.cols.find(c=>grpMatch(c.tag,g))||s.cols.find(c=>!grpTagged(c.tag))||s.cols[0];
+    let txt=(row[col.ci]||'').trim();
+    if(!txt){const alt=s.cols.find(c=>(row[c.ci]||'').trim());if(alt)txt=row[alt.ci].trim();}
+    const k=kindOf(s.name);const ls=lines(txt);
+    h+=`<div class="fcard" style="--k:${KIND[k].k}"><div class="fh"><div class="fi">${fieldIcon(s.name)}</div>
+      <div><div class="ft">${esc(nice(s.name))}</div>${s.when?`<div class="fw">${esc(s.when)}</div>`:''}</div></div>
+      ${ls.length?`<ul>${ls.map(l=>{const see=/see conditioning/i.test(l);const big=l===l.toUpperCase()&&l.length<40;
+        return `<li class="${big?'big':''}">${esc(see?l.replace(/\s*-?\s*see conditioning.*/i,''):l)}${see?`<button class="linkchip" onclick="setFieldTab('cond')">Conditioning &rsaquo;</button>`:''}</li>`;}).join('')}</ul>`
+        :`<div class="empty">Nothing this week.</div>`}</div>`;
+  });
+  return h;
+}
+function conditioning(){
+  const rows=DATA.info.find(t=>/CONDITION/i.test(t.name)).rows;
+  // header rows: sessions (carry right) and levels
+  const sesRow=rows.find(r=>r.some(c=>/SESSION/i.test(c)))||[];
+  const sess=[];let cur='';sesRow.forEach((c,i)=>{if(c)cur=c;sess[i]=cur;});
+  const lvlRow=rows.find(r=>r.some(c=>/LOW|HIGH/i.test(c)))||[];
+  const data={};const groups=[];let grp='';
+  rows.forEach(r=>{
+    if(r===sesRow||r.some(c=>/^(LOW|MID)/i.test(c))&&!r[1])return;
+    if(r[0]&&!/SESSION|PROGRESSION/i.test(r[0])&&r[1])grp=r[0];else if(r[0]&&!r[1])return;
+    if(!/week/i.test(r[1]||''))return;
+    if(!groups.includes(grp))groups.push(grp);
+    const cells=r.slice(2);const filled=cells.map((c,i)=>c?i:-1).filter(i=>i>=0);
+    const row=r.slice();if(filled.length===1&&filled[0]===0)for(let c=2;c<row.length||c<lvlRow.length;c++)row[c]=r[2];  // merged across
+    data[grp]=data[grp]||[];data[grp].push(row);
+  });
+  const g=fieldGroup();
+  const gname=groups.find(x=>grpMatch(x,g==='qb'?'skill':g))||groups.find(x=>grpMatch(x,g))||groups[0]||'';
+  const wrows=data[gname]||[];
+  let wk=Math.min(Store.get('fwk',1),wrows.length);if(wk<1)wk=1;
+  const lvls=[...new Set(lvlRow.filter(Boolean).map(x=>x.trim()))];
+  let lv=Store.get('clvl',lvls[0]);if(!lvls.includes(lv))lv=lvls[0];
+  const r=wrows[wk-1]||[];
+  const sessNames=[...new Set(sess.filter(Boolean))];
+  let h=groupChips()+`<div class="groupnote">Showing <b>${esc(nice(gname))}</b></div>`+weekPips(wrows.length,wk,'setFieldWeek');
+  if(lvls.length>1)h+=`<div class="seg" style="margin-top:6px">${lvls.map(l=>`<button data-on="${l===lv?1:0}" onclick="Store.set('clvl','${esc(l)}');render()">${esc(nice(l).replace(' To ',' → '))}</button>`).join('')}</div>`;
+  sessNames.forEach((sn,si)=>{
+    const ci=sess.findIndex((s,i)=>s===sn&&String(lvlRow[i]||'').trim()===lv);
+    const txt=ci>=0?(r[ci]||'').trim():'';
+    const m=txt.match(/^([^:]{3,60}):\s*([\s\S]*)$/);
+    const head=m?m[1]:'';const body=m?m[2]:txt;
+    const steps=body.split(/(?<=\.)\s+(?=[A-Z0-9])/).map(x=>x.trim()).filter(Boolean);
+    h+=`<div class="fcard" style="--k:${si?'#F472B6':'#F87171'}"><div class="fh"><div class="fi">${SVG.heart}</div>
+      <div><div class="ft">${esc(nice(noParen(sn)))}</div>${paren(sn)?`<div class="fw">${esc(paren(sn))}</div>`:''}</div></div>
+      ${txt?`<ul>${head?`<li class="big">${esc(nice(head))}</li>`:''}${steps.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:`<div class="empty">Nothing scheduled.</div>`}</div>`;
+  });
+  return h;
+}
+function warmUps(){
+  const rows=DATA.info.find(t=>/WARM/i.test(t.name)).rows;
+  const hi=rows.findIndex(r=>r.filter(Boolean).length>1);if(hi<0)return renderGrid(rows);
+  const hdr=rows[hi];const colors=['#A78BFA','#FB923C','#F59E0B','#38BDF8','#2DD4BF','#F472B6'];
+  let h=`<div class="groupnote">Tap a warm up to open it.</div>`;
+  hdr.forEach((name,ci)=>{if(!name)return;
+    const items=rows.slice(hi+1).map(r=>(r[ci]||'').trim()).filter(Boolean).flatMap(x=>x.split('\n')).map(x=>x.trim()).filter(Boolean);
+    const tags=paren(name).split(/\s*[\/,]\s*|\s+or\s+/i).filter(Boolean);
+    const k=colors[ci%colors.length];
+    h+=`<details class="wcard" style="--k:${k}" ${ci===0?'open':''}><summary><div class="wnum">${ci+1}</div><div class="wt"><b>${esc(nice(noParen(name).replace(/^"|"$/g,'').replace(/"/g,'')))}</b>
+      ${tags.length?`<div class="wtags">${tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`:''}</div><div class="wchev">&rsaquo;</div></summary>
+      <div class="wlist">${items.map(it=>{const sub=/^-\s*/.test(it);const m=it.replace(/^-\s*/,'').match(/^(.*?)\s+(\d+\s*x\s*[\w+.]+(?:\s*ea)?)$/i);
+        return `<div class="witem"${sub?' style="padding-left:14px"':''}><span class="wn">${esc(m?m[1]:it.replace(/^-\s*/,''))}</span>${m?`<span class="wd">${esc(m[2])}</span>`:''}</div>`;}).join('')}</div></details>`;
+  });
+  return h;
+}
 function renderGrid(rows){
   let h='',buf=[];
   const flushT=()=>{if(!buf.length)return;
@@ -559,19 +833,24 @@ function renderGrid(rows){
     buf.push(r);});
   flushT();return h;
 }
-function howItWorks(){
+
+/* ===== HELP ===== */
+function viewHelp(){
   const u=SESSION.user||{};
-  return `<div class="infobox">
+  $('#view').innerHTML=`<div class="backrow"><button class="back" onclick="go('programs')">&lsaquo; Home</button></div>
+  <div class="eyebrow" style="margin-top:10px">Holy Cross Football</div><h1>How it works</h1>
+  <div class="infobox">
     <h4>Your account</h4>Logged in as <b>${esc(u.name||'')}</b> (${esc(u.email||'')}) · ${esc(u.position||'')}. Everything you log saves to your account so the coaches can see it.
     <h4>Add it to your Home Screen</h4>iPhone: in Safari tap <b>Share &rsaquo; Add to Home Screen</b>. Android: Chrome menu &rsaquo; <b>Add to Home screen</b>. It opens full-screen like an app.
-    <h4>Finding your lift</h4><b>Programs</b> &rsaquo; your group &rsaquo; pick the lift. <b>Today</b> jumps back to the last lift you opened.
-    <h4>Weeks</h4>Sets and reps change each week. Use the <b>WK</b> buttons at the top of the lift.
-    <h4>Videos</h4>Tap an exercise name with &#9654; to play the demo.
-    <h4>Alternatives</h4>Tap <b>Alternatives</b> to swap an exercise. Your choice sticks.
-    <h4>Tempo &amp; rest</h4>Tap the Tempo box for what the 4 numbers mean. Tap a rest button for a countdown timer.
-    <h4>No signal?</h4>The app still works. Your sets save on your phone and sync automatically next time you have service.
+    <h4>Lifts</h4><b>Lifts</b> &rsaquo; your group &rsaquo; pick the lift. <b>Today</b> jumps back to the last lift you opened. Use the <b>WK</b> buttons for each week's sets and reps.
+    <h4>Schedule</h4>Your week laid out day by day. Pick the option that fits you and tap a lift to open it.
+    <h4>Field</h4>Field work, conditioning and warm ups for each week. It shows your group first. Tap QB / SKILL / LINE to switch.
+    <h4>Videos &amp; alternatives</h4>Tap an exercise name with &#9654; to play the demo. Tap <b>Alternatives</b> to swap an exercise. Your choice sticks.
+    <h4>Tempo &amp; rest</h4>Tap the Tempo box for what the numbers mean. Tap a rest button for a countdown timer.
+    <h4>No signal?</h4>The app still works. Your sets save on your phone and sync next time you have service.
   </div>
-  <button class="reset" onclick="logout()">Log out on this phone</button>`;
+  <button class="reset" onclick="logout()">Log out on this phone</button>
+  <div class="foot">Holy Cross Football · Sport Performance</div>`;
 }
 function logout(){if(!confirm('Log out on this phone? Your logs are saved to your account.'))return;Store.wipe();location.reload();}
 
